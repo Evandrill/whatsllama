@@ -1,0 +1,49 @@
+R11 – Traceur GPS
+R11 – Traceur GPS Étanche 2G pour Véhicules Commerciaux avec Coupe-Moteur/Carburant à Distance
+R11 – Traceur GPS Étanche 2G pour Véhicules Commerciaux avec Coupe-Moteur/Carburant à Distance
+est un terminal de positionnement multifonctionnel 2G, conçu pour les véhicules commerciaux. Il prend en charge le positionnement
+GPS + BeiDou + LBS
+(et WiFi en option) et offre des fonctionnalités avancées pour la gestion de flotte et la sécurité des véhicules.
+Analyse du Comportement de Conduite
+Détection d’accélérations brusques, freinages rapides et virages serrés.
+Capteur de vibrations à sensibilité réglable sur 10 niveaux.
+Alertes et statistiques pour encourager une conduite sécurisée et réduire les coûts d’exploitation.
+Fonction typique pour sécuriser les véhicules en cas de vol.
+Commande à distance via le système pour immobiliser le véhicule.
+Détection et notification des vibrations inhabituelles.
+Alarme de Batterie Faible
+Alerte immédiate en cas de faible niveau de batterie.
+Alarme de Zone GEO-Fence
+Personnalisation des zones géographiques et alertes lorsque le véhicule entre ou sort de ces zones.
+Résistance à l’eau et à la poussière pour un fonctionnement fiable dans toutes les conditions.
+Le traceur GPS R11 est idéal pour :
+Gestion de Flottes :
+Optimisation des opérations pour les entreprises de transport.
+Leasing et Financement Automobile :
+Surveillance des actifs pour les entreprises de crédit et hypothèques.
+Sécurité des Véhicules Anciens :
+Protection et suivi des véhicules précieux.
+Véhicules de Construction :
+Suivi en temps réel pour les projets sur site.
+Modes de Positionnement :
+GPS + BDS + LBS
+Fréquences de Communication :
+GPS (Jaune), GSM (Rouge)
+77 x 28 x 14 mm
+Indice de Protection :
+Temps de Positionnement (Ciel Ouvert) :
+Démarrage à chaud <2 s, Démarrage à froid <38 s
+Immobilisation du véhicule en cas d’urgence via un relais installé.
+Notification immédiate en cas de vibrations inhabituelles.
+Surveillance de l’état d’allumage via le système.
+Analyse du Comportement de Conduite
+Statistiques et alertes pour encourager une conduite plus sécurisée.
+Alarme de Batterie Faible
+Notifications pour prévenir les interruptions inattendues.
+Configuration de zones de sécurité pour un suivi précis.
+Aucun, Installation à domicile, Installation sur site
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “R11 – Traceur GPS”
+R31 – Traceur GPS
+V6 – Traceur GPS
+V6-S – Traceur GPS

@@ -1,0 +1,31 @@
+Compte tenu du fait que la sécurité est un pilier essentiel pour protéger votre entreprise contre les menaces numériques en constante évolution, nous sommes convaincus de l'importance de la formation en cybersécurité. C'est pourquoi nous proposons une gamme complète de formations adaptées à vos besoins spécifiques, allant de la sensibilisation générale à la maîtrise de techniques avancées.
+Sensibilisation à la cybersécurité
+Nous proposons des sessions de sensibilisation interactives et engageantes pour tous les niveaux de votre organisation. Ces formations visent à
+Informer vos employés sur les risques liés à la cybersécurité, tels que le phishing, les ransomwares et les attaques d'ingénierie sociale.
+Responsabiliser vos équipes en leur donnant les clés pour adopter des comportements sécuritaires au quotidien.
+Créer une culture de sécurité au sein de votre entreprise, où chaque employé est conscient de son rôle dans la protection des actifs numériques.
+Modules techniques pour différents secteurs
+Nos formations techniques sont conçues pour répondre aux défis spéc​ifiques de votre secteur d'activité. Pour les télécoms et les finances, nous proposons des modules tels que
+Identification et mitigation des risques spécifiques aux réseaux informatique, protection des infrastructures critiques et des données sensibles.
+Sécurité des transactions financières
+Mise en place de mesures de sécurité robustes pour protéger les transactions financières, lutte contre la fraude et le blanchiment d'argent.
+Sécurité des données personnelles
+Conformité aux réglementations en vigueur sur la protection des données personnelles (RGPD, etc.), mise en œuvre de mesures techniques et organisationnelles pour assurer la confidentialité et l'intégrité des données.
+Formations en tests de sécurité
+Apprentissage des méthodologies et des outils de tests de pénétration, de tests d'intrusion et d'audits de sécurité pour évaluer et améliorer la sécurité de vos systèmes.
+Gestion des incidents de sécurité
+Mise en place de procédures de réponse aux incidents, analyse forensique, communication de crise et remédiation.
+Sécurité des applications web et mobiles
+Identification et correction des vulnérabilités dans les applications web et mobiles, protection contre les attaques les plus courantes (injection SQL, XSS, CSRF, etc.).
+Préparation aux certifications de sécurité
+Préparation aux certifications reconnues telles que CISSP, CISM, CEH, etc., pour valider les compétences de vos équipes et renforcer leur crédibilité
+Plan d'organisation de la formation
+Interaction avec les formateurs
+Vous pouvez interagir avec nos formateurs expérimentés et d'autres participants via des forums de discussion et des sessions de questions-réponses en direct, vous permettant ainsi d'échanger des idées et de bénéficier d'un soutien personnalisé tout au long de votre formation.
+Nos formations sont structurées en modules   hebdomadaires pour faciliter l'apprentissage   progressif et approfondi des différents sujets.
+Accès à la plateforme en ligne
+Notre plateforme d'apprentissage en ligne vous offre un accès continu, 24h/24 et 7j/7, à tous vos supports de cours, exercices interactifs et évaluations.
+Les modules sont proposés en présentiel ou à distance, selon vos préférences et vos contraintes. Vous avez le choix du format qui convient le mieux à votre emploi du temps.
+Vulnérabilités détectées et signalées dans le cyberespace national, y compris les banques, les sociétés d'assurance, les organismes gouvernementaux et les PME
+clients nous font confiance
+Plus de 10 ingénieurs experts actifs en cybersécurité

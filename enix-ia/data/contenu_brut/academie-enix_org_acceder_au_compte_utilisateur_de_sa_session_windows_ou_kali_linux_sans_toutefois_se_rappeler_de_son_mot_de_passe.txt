@@ -1,0 +1,11 @@
+Aujourd’hui nous allons vous montrer comment avoir accès à votre compte utilisateur de votre session Windows ou kali linux protégé par un mot de passe que vous aurez malencontreusement oublié.
+Nous allons tout d’abord voir comment procéder pour accéder à son compte Windows verrouillé par un mot de passe que vous aurez oublié.
+Nous allons donc vous montrer comment résoudre ce problème. Pour pouvoir y arriver nous aurons besoin qu’un système d’exploitation d’une distribution GNU Linux (dans notre cas kali Linux) installé en dual boot sur votre ordinateur, c’est-à-dire conjointement avec votre système d’exploitation Windows ; ou alors présent sur un live CD ou une clé USB bootable.
+NB : Toute autre distribution GNU Linux tel que (Ubuntu, Debian, …) ferait également l’affaire à la place de kali Linux)
+Une fois notre session de kali Linux démarré, nous lançons le terminal :
+dans « media/E652C14B52C120E3/Windows/System32 », pour ce faire nous utilisons la
+Une fois les modifications effectuées, nous redémarrons l’ordinateur :
+NB : Notre session Windows utilisé ici est Windows 7, mais ses commandes sont aussi valables pour les autres Windows (10, 8, …)
+[nom_utilisateur] [mot_de_passe] /add » ensuite sur la touche « entrée » ; par exemple
+il vous suffira juste étant dans votre nouveau compte utilisateur de supprimer l’ancien compte.
+pour publier un commentaire.

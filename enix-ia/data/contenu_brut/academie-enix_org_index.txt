@@ -1,0 +1,47 @@
+Nous vous aidons à devenir un Hacker éthique du
+niveau zéro (débutant) au niveau Héro (expert). Consulter notre
+guide de cursus pour une meilleure orientation de formation en
+cybersécurité ou choisissez une formation de spécialisation.
+Nous vous aidons à devenir un Hacker éthique du
+niveau zéro (débutant) au niveau Héro (expert). Consulter notre
+guide de cursus pour une meilleure orientation de formation en
+cybersécurité ou choisissez une formation de spécialisation.
+LES HACKERS SONT ICI
+Nous mettons à disposition de nos étudiants des environnements
+virtuelles calqués sur le modèle des infrastructures d’entreprises pour
+qu’ils s’entrainent régulièrement à Hacker et en toute légalité.
+Site web, Réseaux, CTF, Labs Red Team, Active Directory, Forensics, etc.
+UN CLOUD PRIVE D’EXERCICES
+Nous mettons à disposition de nos étudiants des environnements
+virtuelles calqués sur le modèle des infrastructures d’entreprises pour
+qu’ils s’entrainent régulièrement à Hacker et en toute légalité.
+Site web, Réseaux, CTF, Labs Red Team, Active Directory, Forensics, etc.
+UN CLOUD PRIVE D’EXERCICES
+En tant qu’Hacker, vous pouvez gagner des revenus allant de
+10 000 à plus d’un million de FCFA. Cherchez et signalez les failles
+de sécurité sur les plateformes des organismes partenaires à notre
+programme de Bug Bounty.
+PROGRAMME DE BUG BOUNTY
+En tant qu’Hacker, vous pouvez gagner des revenus allant de
+10 000 à plus d’un million de FCFA. Cherchez et signalez les failles
+de sécurité sur les plateformes des organismes partenaires à notre
+programme de Bug Bounty.
+PROGRAMME DE BUG BOUNTY
+Des cours d’excellente qualité
+Nous proposons des formations très techniques, pratiques et complètes. Elles vont des bases d’un sujet précis aux points les plus avancés. Ainsi l’étudiant a la capacité de créer de la valeur pour les entreprises.
+Des exercices proches du monde réel
+Nos instructeurs sont des praticiens du monde réel et savent que les formations sur les méthodes d’audit habituel a peu de valeur.  Nous accordons de l’importance à la création des exercices sur les scénarios du monde réel.
+Les clients nous recommendent
+Les témoignages de nos clients et étudiants sont le plus grand insigne d’honneur que nous puissions espérer mettre en valeur. Nous vous invitons à consulter notre page de témoignages afin de faire votre propre opinion.
+ACX201.1-Anonymat et investigation en ligne
+ACX201.2-Investigation sur les équipements et fichiers numériques
+ACX201.X – Bon d’examen (Certification ECMI)
+ACX101.2-La sécurité des informations en ligne
+ACX 301.3 – Reconnaissance et Ecoute des Réseaux
+La reconnaissance constitue la première phase critique de tout processus d’évaluation de sécurité. Elle se définit comme l’ensemble des techniques et méthodologies permettant de collecter des informations sur une cible (organisation, système ou réseau) afin d’en identifier les caractéristiques, les vulnérabilités potentielles et les vecteurs d’attaque possibles. Dans le contexte…
+Multiples vulnérabilités dans Google Chrome
+Résumé De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à…
+Multiples Vulnérabilités dans les produits Apple
+Résumé De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent…
+Orange Cyberdéfense: Lancement au Maroc de son service Microsoc à destination des entreprises de toutes tailles
+La solution managée de détection et protection des postes de travail et serveurs…

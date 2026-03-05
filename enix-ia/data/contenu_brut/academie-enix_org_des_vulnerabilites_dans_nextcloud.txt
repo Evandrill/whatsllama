@@ -1,0 +1,27 @@
+De multiples vulnérabilités ont été découvertes dans les produits Nextcloud. Certaines d’entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un contournement de la politique de sécurité et une atteinte à la confidentialité des données.
+Exécution de code arbitraire à distance
+Contournement de la politique de sécurité
+Atteinte à la confidentialité des données
+Injection de code indirecte à distance (XSS)
+Nextcloud Server versions 20.x antérieures à 20.0.12
+Nextcloud Server versions 21.x antérieures à 21.0.4
+Nextcloud Server versions 22.x antérieures à 22.1.0
+Nextcloud Richdocuments versions antérieures à 3.8.4
+Nextcloud Richdocuments versions 4.x antérieures à 4.2.1
+Nextcloud Deck versions 1.5.x antérieures à 1.5.1
+Nextcloud Deck versions 1.4.x antérieures à 1.4.4
+Nextcloud Deck versions 1.2.x antérieures à 1.2.9
+Nextcloud Circles versions 0.19.x antérieures à 0.19.15
+Nextcloud Circles versions 0.20.x antérieures à 0.20.11
+Nextcloud Circles versions 0.21.x antérieures à 0.21.4
+Se référer aux bulletins de sécurité ci-dessous pour l’obtention des correctifs.
+Bulletin de sécurité Nextcloud CVE-2021-32802 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-37628 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-32800 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-37631 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-37630 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-32766 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-32782 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-37629 du 06 septembre 2021
+Bulletin de sécurité Nextcloud CVE-2021-32801 du 06 septembre 2021
+pour publier un commentaire.

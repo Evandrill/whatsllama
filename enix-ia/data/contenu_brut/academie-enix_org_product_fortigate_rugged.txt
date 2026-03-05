@@ -1,0 +1,16 @@
+Les pare-feux d’entrée de gamme FortiGate sont disponibles dans un format compact et économique qui consolide des fonctionnalités réseau et de sécurité avancées contre les cyber-attaques. Ces pare-feux sont conçus autour de processeurs de sécurité SOC (system-on-a-chip) et proposent le meilleur en matière de VPN IPSec, de protection contre les menaces et de performances pour l’inspection des flux SSL.
+Nos fonctionnalités SD-WAN intégrées permettent aux entreprises d’interconnecter leurs multiples sites, pour encourager la transformation digitale et l’adoption du cloud même sur ces sites distants. Cette approche améliore la productivité et se veut une alternative moins onéreuse aux liens MPLS, en offrant un accès direct à Internet et aux applications SaaS.
+Pour une gestion plus simple, FortiCloud dote ces appliances d’un déploiement automatisé, d’une gestion à partir du cloud, de fonctions complètes de logs et de différentes options de configuration. L’interface de gestion unifiée prend en charge une ou plusieurs appliances de sécurité.
+Les Pare-feu robustes de nouvelle génération FortiGate offrent une sécurité d’entreprise pour les environnements technologiques opérationnels avec une visibilité réseau complète et une protection contre les menaces. Les organisations peuvent intégrer la sécurité dans les architectures de systèmes de contrôle industriel (ICS) et construire des réseaux qui :
+S’adapter aux environnements difficiles et industriels
+Assurez une défense cohérente en temps réel avec FortiGuard Security Services for OT
+Prise en charge d’une connectivité fiable à moindre coût grâce au SD-WAN intégré
+Utilisez un accès à distance sécurisé avec des fonctionnalités d’authentification multifacteur et d’authentification unique
+Offrez une sécurité ultra-rapide, de bout en bout
+Assurer la sécurité de la technologie opérationnelle avec les pare-feu fortiGate Rugged Series
+Les NGFW fortiGate Rugged réduisent les coûts et la complexité en éliminant les produits ponctuels et en consolidant les capacités de sécurité dans les environnements industriels. Il s’agit notamment du SD-WAN, de l’inspection SSL (y compris TLS 1.3), du filtrage Web, du contrôle des applications et de la prévention des intrusions (IPS) pour fournir visibilité et protection.
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “FortiGate Rugged”
+pour publier un avis.
+Sophos XG 135 – Rev 3 – dispositif de sécurité – avec EnterpriseProtect Plus pendant 3 ans
+Sophos SG 310 – dispositif de sécurité

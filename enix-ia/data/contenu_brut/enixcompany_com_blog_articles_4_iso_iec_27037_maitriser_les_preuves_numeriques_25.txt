@@ -1,0 +1,27 @@
+ISO/IEC 27037 – Maîtriser les Preuves Numériques
+Identification, Collecte, Acquisition et Préservation : Lignes Directrices Essentielles
+Dans un monde où les cyberattaques, fraudes et incidents numériques se multiplient, la capacité à
+identifier, collecter et préserver des preuves numériques
+est devenue un enjeu majeur pour les entreprises, les institutions et les experts en cybersécurité.
+apporte un cadre indispensable pour garantir l’intégrité, la fiabilité et l’acceptabilité des preuves dans le cadre d’investigations numériques.
+Que couvre la norme ISO/IEC 27037 ?
+La norme fournit des lignes directrices pour :
+✅ Identifier les éléments numériques pertinents sur une scène ou un système informatique
+✅ Collecter les preuves de manière méthodique et documentée
+✅ Acquérir les données sans altérer leur intégrité
+✅ Préserver les éléments collectés afin qu’ils restent exploitables tout au long de l’enquête
+Pourquoi est-ce essentiel pour votre organisation ?
+Assurer la conformité légale et réglementaire
+Renforcer la crédibilité en cas de litige ou de contentieux
+Protéger votre réputation en cas d’incident majeur
+Mieux coopérer avec les autorités et les partenaires externes
+Téléchargez notre eBook exclusif
+Nous avons préparé un
+pour vous aider à comprendre et appliquer les recommandations de la norme ISO/IEC 27037 dans votre contexte professionnel.
+Téléchargez-le dès maintenant ici
+Nos experts ENIX sont à votre disposition pour vous accompagner dans :
+La mise en place de procédures conformes
+La formation de vos équipes
+La réalisation d’investigations numériques complexes
+Partagez cet article à vos équipes et partenaires, et contribuez à renforcer la maturité cyber de votre organisation.
+Découvrez le Hacking avec Rust

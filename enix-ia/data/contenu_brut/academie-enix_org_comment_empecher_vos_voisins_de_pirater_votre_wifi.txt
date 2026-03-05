@@ -1,0 +1,19 @@
+pour ne plus être le fournisseur officieux du wifi de tout votre immeuble.
+les identifiants de connexion Admin de votre routeur (SSID)
+Lorsque votre routeur tout neuf arrive chez vous, l’identifiant administrateur et le mot de passe sont configurés par défaut. Or, le nom et le mot de passe par défaut du routeur sont généralement le nom du fabricant. Changez-les lors de l’installation de votre routeur car les marques les plus vendues mettent à disposition sur internet les mots de passe par
+et les adresses IP. N’importe qui peut donc se connecter à votre réseau si vous ne les modifiez pas.
+2- Activez le cryptage WPA2
+Le WAP2 est un système d’authentification et de cryptage permettant de s’assurer que seules les personnes connaissant le mot de
+du routeur peuvent accéder au
+. Il est facile à mettre en place pendant l’installation.
+Tous les appareils qui se connectent à un réseau wifi ont un identifiant unique appelé « adresse physique » ou « adresse Media Access Control (MAC) ». Pour empêcher des inconnus de se connecter à votre réseau, il suffit d’entrer les adresses MAC de tous les appareils que vous utilisez régulièrement dans le panneau de contrôle de votre routeur. Et les
+qui ne sont pas inscrits dans la liste ne pourront pas s’y connecter.
+4- Gardez toujours votre routeur à jour
+d’exploitation n’est à l’abri des
+dans ce système pourrait être une belle occasion pour un hacker de pénétrer votre réseau et de voler vos données personnelles. Même si la plupart des
+se mettent à jour automatiquement aujourd’hui, certain ont encore besoin que vous le fassiez manuellement.
+5- Réduisez la portée de votre réseau
+La plupart des gens désirent que leur réseau ait une portée la plus longue possible, mais il est parfois bien plus judicieux de la restreindre à une petite zone de couverture. Si vous vivez dans un immeuble, vous n’avez aucun intérêt à ce que vos voisins de palier puissent y avoir accès. Restreindre la portée de son réseau, c’est diviser le nombre de hackers potentiels !
+Regardez régulièrement le panneau de contrôle de votre routeur et vérifiez quels appareils y sont connectés. S’il y a des appareils inconnus, c’est que votre réseau est utilisé par un de vos voisins.
+NB : Pour les Téléphones, j’insiste sur les Mots de passes ils doivent être fort : Majuscule, Minuscule, chiffre et caractéristiques spéciaux (*, //, &, /….)
+pour publier un commentaire.

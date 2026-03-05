@@ -1,0 +1,12 @@
+En tant que professionnel de la cybersécurité pour un organisme, vous avez la mission de rechercher, trouver les vulnérabilités et travailler pour les atténuer avant qu’un pirate informatique n’attaque.
+Pensez-vous être déjà prêt à relever ce défi ?
+L’ECWH est un cours minutieusement conçu pour fournir des capacités de tests de sécurités à un hacker éthique. Il s’agit également d’une certification indispensable pour tout responsable de sécurité informatique. L’ECWH est constitué de 09 modules (ACX301.1 à ACX301.9) qui donnent à l’apprenant les capacités de reconnaître les vulnérabilités sur un système informatique, exploiter les failles disponibles et protéger l’organisme contre les menaces tant extérieurs qu’intérieurs.
+La formation est constituée des cours en ligne, des laboratoires de tests de sécurité, des exercices sur les scénarios proches d’environnement réel et couronné par l’examen final qui donne droit à l’obtention de la certification.
+A qui est destiné cette formation ?
+Justifier votre familiarisation avec internet et les outils informatiques.
+En séminaire ou en salle : 5 jours
+En ligne : Au rythme de l’apprenant
+Obtenir une note supérieur ou égale à 80 % à aux examens finales (Théorique et pratique)
+ACX301.1 – Les Fondamentaux de la Cybersécurité et des Réseaux
+ACX301.2-Les S.E et la Programmation en Langage des Scripts
+Ce module vous permettra de maîtriser les différents systèmes d’exploitation et leurs lignes de commande, des compétences essentielles pour tout professionnel de la cybersécurité. Vous apprendrez à naviguer et à manipuler efficacement les systèmes Windows et Linux à travers leurs interfaces en ligne de commande respectives. Objectifs du module: Comprendre…

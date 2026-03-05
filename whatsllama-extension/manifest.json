@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsLLaMA - Panneau de Contrôle",
+  "version": "2.5.0",
+  "description": "Configure et contrôle le serveur autonome WhatsLLaMA.",
+  "permissions": [],
+
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "WhatsLLaMA - Contrôle"
+  }
+}

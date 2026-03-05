@@ -1,0 +1,15 @@
+Découvrez le Hacking avec Rust
+Dans un contexte où la numérisation s'accélère et où les menaces cybernétiques deviennent de plus en plus sophistiquées, la nécessité d'outils sûrs, performants et adaptés au contexte local est plus pressante que jamais.
+Rust, reconnu mondialement pour sa
+gestion de la concurrence
+, s'impose comme un langage de choix pour les projets de cybersécurité de nouvelle génération.
+Hacking avec Rust – Une approche adaptée au contexte local
+✅ Ce support vise à former les professionnels et étudiants camerounais aux fondamentaux de Rust appliqués à la cybersécurité, tout en mettant en lumière les réalités locales
+🎯 Ce que vous allez découvrir dans ce document:
+fondamentaux du langage Rust
+appliqués à la cybersécurité.
+pour mieux comprendre des concepts complexes.
+pour vous entraîner sur des cas réels du contexte africain.
+Nous vous invitons à télécharger le document complet ici
+Télécharger "Hacking avec Rust"
+Referentiel ACX301 – Notre Méthodologie de Pentest Conçue pour le Terrain

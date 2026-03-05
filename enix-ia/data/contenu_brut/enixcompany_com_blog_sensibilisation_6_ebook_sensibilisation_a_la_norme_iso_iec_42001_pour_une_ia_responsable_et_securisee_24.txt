@@ -1,0 +1,17 @@
+[EBOOK] Sensibilisation à la norme ISO/IEC 42001: Pour une IA responsable et sécurisée
+L’intelligence artificielle est aujourd’hui au cœur des innovations technologiques, mais sa croissance rapide soulève des enjeux majeurs en matière d’éthique, de transparence et de sécurité. C’est dans ce contexte que la norme
+est née : une référence internationale pour un
+management structuré et responsable
+des systèmes d’intelligence artificielle.
+, nous croyons fermement qu’un développement technologique durable passe par des pratiques encadrées. C’est pourquoi nous avons rédigé un document de
+sensibilisation claire et accessible
+autour de cette nouvelle norme, à destination des professionnels du numérique, des responsables IT et des décideurs publics.
+📘 Au sommaire :
+Comprendre les objectifs de la norme ISO 42001
+Identifier les bonnes pratiques pour une IA fiable
+Anticiper les exigences réglementaires futures
+Intégrer un système de management adapté à vos projets IA
+ISO 42001 et les autres normes ISO (27001 et 9001)
+Téléchargez gratuitement notre eBook
+pour approfondir le sujet et découvrir comment ENIX SARL peut vous accompagner dans votre démarche de conformité :
+[Lien de téléchargement de l’eBook]

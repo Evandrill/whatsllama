@@ -1,0 +1,52 @@
+S208L – Traceur GPS 4G pour Flottes de Transport avec Coupure de Carburant à Distance
+S208L – Traceur GPS 4G pour Flottes de Transport avec Coupure de Carburant à Distance
+est un traceur GPS 4G CAT4 conçu pour les entreprises de transport routier et de gestion de flottes. Intégrant des technologies avancées telles que le positionnement GPS/BDS, il offre des fonctionnalités complètes, notamment la localisation en temps réel, la coupure à distance du carburant, la détection d’anomalies, et bien plus encore.
+Prend en charge GPS/BDS/GLONASS pour une précision de localisation jusqu’à
+Temps de démarrage :
+Démarrage à chaud : <1 s
+Démarrage à froid : <15 s
+Coupure à Distance du Carburant et de l’Électricité
+Permet d’immobiliser le véhicule à distance pour des raisons de sécurité ou en cas de vol.
+Détection des vibrations anormales avec notification en temps réel.
+Rapport sur le Carburant
+Surveillance des variations soudaines du niveau de carburant pour prévenir les fuites ou le vol.
+Alarme de Dépassement de Vitesse
+Envoi d’une alerte lorsque le véhicule dépasse la vitesse définie.
+Détection de Température (Optionnelle)
+Surveillance des variations brusques de température, idéale pour les chaînes frigorifiques.
+Écoute à Distance (Optionnelle)
+Permet d’écouter en direct via un appel au numéro de la carte SIM du traceur.
+Le traceur GPS S208L est idéal pour :
+Gestion de Flottes :
+Suivi en temps réel pour optimiser les opérations.
+Transport Chaîne Frigorifique :
+Surveillance des conditions de température.
+Planification et répartition des véhicules d’intervention.
+Gestion des Véhicules d’Entreprise :
+Suivi des performances et sécurité des véhicules de fonction.
+Engins de Chantier :
+Suivi des machines pour améliorer la productivité.
+Modes de Positionnement :
+Norme de Communication :
+Fréquence de Communication :
+CN-GSM : 900/1800 MHz
+EU-GSM : 850/900/1800/1900 MHz
+Plage de Tension :
+101.0 x 50.0 x 24.0 mm
+Envoie une alerte en cas de changement brusque du niveau de carburant.
+Alarme de Coupure d’Alimentation
+Notifie lorsque le traceur est déconnecté de l’alimentation principale.
+Permet au conducteur de signaler une urgence ou une situation anormale.
+Rapports et Suivi en Temps Réel
+Plateformes prises en charge : Android, iOS, Web/WAP.
+Pourquoi Choisir le S208L ?
+Basé sur les dernières innovations 4G pour un suivi précis et rapide.
+Coupure de carburant et détection des anomalies en temps réel.
+Convient à de multiples industries, du transport frigorifique à la gestion de flottes d’entreprise.
+Aucun, Installation à domicile, Installation sur site
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “S208L Traceur GPS”
+R31 – Traceur GPS
+R11 – Traceur GPS
+V6 – Traceur GPS
+V6-S – Traceur GPS

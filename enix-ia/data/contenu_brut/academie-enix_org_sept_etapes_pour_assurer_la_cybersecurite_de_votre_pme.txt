@@ -1,0 +1,23 @@
+vous propose sept étapes pour assurer la cybersécurité de votre PME :
+1. Faire de l’éducation numérique une priorité
+Un personnel instruit doit être une priorité absolue. La vérité est que de nombreuses cyberattaques visent une entreprise là où elle est la plus vulnérable : l’humain. Par conséquent, la formation du personnel sur le type de menaces et la manière de les traiter doit occuper une place centrale dans le plan de sensibilisation à la cybersécurité.
+Chaque incident de sécurité doit être l’occasion d’éduquer, de tester et de renforcer les détails sur ce que l’entreprise protège et pourquoi il est important de se comporter d’une certaine manière.
+Une fois que le personnel comprend ce que l’entreprise essaie de protéger et acquiert l’importance de suivre des comportements sécurisés, il devient responsable et participe activement à la création d’un environnement sécurisé.
+2. Se défendre avec l’authentification multifactorielle
+Chaque petite entreprise devrait utiliser l’authentification multifactorielle comme première ligne de défense, car il est difficile pour les cyber-attaquants de se déplacer. L’authentification multifactorielle est simple et disponible sur la plupart des plates-formes cloud, gratuitement ou à faible coût.
+3. Sauvegarde et restauration rapide des données
+La sauvegarde et la restauration efficaces des données est le fondement de la cybersécurité. Les données qui ne peuvent pas être restaurées à leur état d’origine sont inutiles, il faut donc systématiquement sauvegarder et vérifier la fiabilité des données une fois restaurées.
+Les systèmes de sauvegarde peuvent être automatisés avec un investissement de temps minimal. En fait, ce processus ne peut prendre que 15 minutes par mois. Vérifier que les données peuvent être entièrement restaurées en seulement trois heures par an est le meilleur investissement que vous puissiez faire en matière de sécurité.
+4. Chiffrement de l’accès à distance au réseau
+La protection et le chiffrement de l’accès à distance sur le réseau interne de la PME est une couche essentielle de la cybersécurité, car les employés et les tiers peuvent se connecter au système à distance à l’aide de leurs téléphones ou d’autres appareils.
+L’utilisation du chiffrement VPN ou de la sécurité de niveau SSL/TLS pour protéger l’accès au réseau ajoute une couche d’assurance car les employés et les tiers peuvent ne pas toujours bénéficier d’une sécurité adéquate de leur côté.
+5. Règle du moindre privilège
+Il s’agit d’une étape simple à mettre en œuvre, mais de nombreuses petites entreprises ne sont pas vigilantes quant à savoir qui a accès à quoi. Le personnel ne devrait pas accéder qu’à ce dont ils ont besoin pour son rôle et son niveau. De plus, lorsque les rôles changent, l’accès doit être revu en utilisant ce principe.
+Les systèmes doivent être traités comme des personnes, ils ne devraient également avoir qu’un accès essentiel à leur fonction. Si un ordinateur ou un appareil n’a pas besoin d’accéder à un serveur, ne lui donnez pas accès.
+6. Réduction de la surface d’attaque
+Il n’est pas nécessaire que tout soit en ligne, c’est-à-dire sur le cloud ou sur un ordinateur connecté au réseau interne. Quelque chose qui ne peut pas être accédé est essentiellement une chambre forte impénétrable, les pirates ne peuvent pas attaquer quelque chose qu’ils ne peuvent pas atteindre.
+Les stratégies de base de réduction d’une surface d’attaque sont les suivants : réduction de la quantité de code en cours d’exécution, limitation du nombre de points d’entrée disponibles pour les utilisateurs non approuvés et élimination des services relativement peu demandés.
+7. La gestion des correctifs est indispensable
+Un logiciel est mis à jour en permanence pour remédier à toutes les vulnérabilités de sécurité et fournir de nouvelles fonctionnalités. Il faut vérifier régulièrement les mises à jour logicielles pour s’assurer que vous utilisez la dernière version, stable et testée. N’oubliez pas que les correctifs ne s’appliquent pas seulement aux systèmes d’exploitation et aux applications, mais également au micrologiciel de tous les périphériques tels que les routeurs, les pare-feu et les imprimantes.
+En suivant ces étapes de cybersécurité pour les petites entreprises, en gardant à l’esprit les principes de simplicité, de contrôle d’accès, de confidentialité, d’intégrité, de disponibilité et de stratification, une PME sera en mesure de créer un système plus sûre et résiliente.
+pour publier un commentaire.

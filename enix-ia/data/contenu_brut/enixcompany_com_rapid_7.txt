@@ -1,0 +1,46 @@
+Rapid7 offre la visibilité et l'automatisation pour renforcer la prévention, la détection et la neutralisation des attaques, permettant à vos équipes d'être plus efficaces dans un paysage informatique en évolution constante.
+Nos partenaires chez Rapid7, des experts de premier plan en matière de cybersécurité, analysent les vulnérabilités, les mauvaises configurations et les données sur les menaces pour fournir des conseils et des renseignements précieux. Ces informations permettent aux organisations de renforcer proactivement leurs programmes de sécurité, en les informant, les aidant à se développer et à s'améliorer continuellement.
+Explorez la gamme de produits Rapid7.
+La Solution Ultime de Tests de Pénétration
+Metasploit Pro, soutenu par une communauté de plus de
+utilisateurs et contributeurs, est la solution de test de pénétration la plus puissante et la plus influente au monde.
+Grâce à une base de données en constante croissance de plus de
+, il permet de simuler des attaques réelles pour identifier et corriger les vulnérabilités les plus critiques. Metasploit Pro a démontré une réduction de
+des vulnérabilités en un an pour les utilisateurs, en intégrant des techniques d'évasion des antivirus et des modules post-exploitation pour une analyse approfondie.
+Les fonctionnalités avancées de priorisation des vecteurs d'attaque et de vérification des contrôles compensatoires garantissent que votre équipe de sécurité peut identifier et résoudre les menaces de manière efficace et rapide. Utilisez Metasploit Pro pour transformer votre approche de la cybersécurité et renforcer la résilience de votre organisation contre les cyberattaques.
+Éliminez les risques liés au cloud. Automatisez la conformité.
+Surveillez les Risques Cloud en Temps Réel :
+Détectez instantanément les risques liés au cloud grâce à une visibilité en temps réel sur l'ensemble de votre environnement, sans besoin d'agent.
+Priorisez les Risques avec un Contexte Multicouche :
+Identifiez et priorisez efficacement les signaux de risque grâce à une analyse contextuelle complète, offrant une couverture étendue et approfondie des principales plateformes cloud.
+Automatisez la Conformité Cloud à Votre Façon :
+Faites respecter les normes organisationnelles, simplifiez le processus de remédiation et corrigez immédiatement les écarts de conformité avec notre automatisation native sans code.
+Nouvelle génération  de SIEM pour l'ère du cloud
+Échelle et Vitesse pour les Environnements Hybrides :
+Facilitez la transformation numérique, l'adoption du SaaS et le développement agile avec une solution de gestion de la sécurité de l'information et des événements (SIEM) native au cloud et élastique.
+Identifiez des Informations Critiques et Exploitables :
+Maîtrisez votre surface d'attaque grâce à des détections comportementales basées sur l'IA, des informations sur les menaces validées par des experts et des analyses avancées.
+Agissez en Toute Confiance Face aux Menaces :
+Des chronologies d'enquête riches en contexte fournissent une vue détaillée des techniques d'attaque, des impacts et des réponses recommandées, vous permettant de réagir efficacement où que se trouvent les menaces.
+Restez en avance sur les vulnérabilités
+Découvrez et Priorisez les Vulnérabilités Actives en Premier :
+Bénéficiez d'une visibilité complète sur vos actifs informatiques. Évaluez et hiérarchisez en continu les vulnérabilités critiques pour une remédiation rapide et efficace.
+Accélérez la Remédiation grâce au Suivi et à la Collaboration :
+Améliorez la compréhension des risques au sein de votre service informatique. Accélérez le processus de remédiation avec des solutions automatisées et suivez les progrès grâce à des tableaux de bord et des rapports détaillés.
+Assurez votre Conformité aux Exigences Politiques et Réglementaires :
+Évitez les surprises liées à un manque de conformité. Évaluez vos actifs en fonction des normes de l'industrie pour rester toujours en règle avec les politiques et réglementations en vigueur.
+Exploitez les Recherches d'Experts et les Informations de la Communauté :
+Utilisez les insights de Rapid7 Labs pour identifier les actifs accessibles sur internet et mieux prioriser les vulnérabilités grâce à des renseignements actualisés et fiables.
+Réduisez efficacement les risques dans les applications web modernes
+InsightAppSec effectue des tests de sécurité black-box pour automatiser l'identification, la hiérarchisation des vulnérabilités, la priorisation des actions et la réduction des risques applicatifs.
+Tests de Sécurité des Applications Dynamiques (DAST) :
+Bénéficiez d'une identification précise et exploitable des vulnérabilités grâce à un cadre d'attaque et une bibliothèque à la pointe de l'industrie.
+Rejouez les Attaques et Validez les Correctifs :
+Accélérez la remédiation et minimisez les allers-retours avec votre équipe de développement en offrant un accès en libre-service pour rejouer les attaques et valider les correctifs.
+Intégrez la Sécurité dans les Workflows de Développement :
+Renforcez la prévention des risques dès le début en intégrant des tests de sécurité dans votre pipeline de développement et en harmonisant les workflows des équipes de développement et de sécurité.
+Explorez en profondeur les points de terminaison de votre organisation
+Velociraptor est une plateforme unique et avancée de surveillance des points de terminaison, de criminalistique numérique et de réponse cybernétique open-source.
+Elle vous permet de répondre plus efficacement à un large éventail d'enquêtes de criminalistique numérique, de réponses aux incidents cybernétiques et de violations de données.
+Nexpose Vulnerability Scanner offre une approche robuste pour l'identification et la gestion des vulnérabilités directement depuis votre site. Avec une analyse approfondie de vos actifs et une détection précise des failles de sécurité, Nexpose vous permet de renforcer proactivement la sécurité de votre infrastructure informatique. Grâce à son interface conviviale et ses fonctionnalités avancées, Nexpose simplifie le processus de gestion des vulnérabilités, vous aidant ainsi à protéger efficacement votre organisation contre les cybermenaces.
+Commandez dès maintenant un produit.

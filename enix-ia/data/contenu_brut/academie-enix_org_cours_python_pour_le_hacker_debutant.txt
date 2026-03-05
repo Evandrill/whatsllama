@@ -1,0 +1,22 @@
+Bénéficiez de de 10% de réduction sur tous nos produits avec le code promo ACX-WELCOME
+ACX301.2-Les S.E et la Programmation en Langage des Scripts
+ACX301.2-Les S.E et la Programmation en Langage des Scripts
+Ce module vous permettra de maîtriser les différents systèmes d’exploitation et leurs lignes de commande, des compétences essentielles pour tout professionnel de la cybersécurité. Vous apprendrez à naviguer et à manipuler efficacement les systèmes Windows et Linux à travers leurs interfaces en ligne de commande respectives.
+Comprendre les concepts fondamentaux des systèmes d’exploitation
+Maîtriser l’invite de commande Windows (CMD)
+Utiliser efficacement le shell UNIX/Linux
+Explorer les fonctionnalités avancées de PowerShell
+Apprendre les bases de la programmation Python pour l’automatisation
+Introduction aux systèmes d’exploitation
+Invite de Commande Windows
+Invite de Commande Windows
+Invite de Commande Windows – Kung Fu
+Shell UNIX (OS Debian/Ubuntu/Kali)
+Shell UNIX (OS Debian/Ubuntu/Kali)
+Shell UNIX (OS Debian/Ubuntu/Kali) – Kung Fu
+PowerShell – Kung Fu
+Programmation en Langage Python
+Programmation en Langage Python
+Python – Kung Fu
+Evaluation de fin du Module
+pour publier un commentaire.

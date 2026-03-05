@@ -1,0 +1,24 @@
+[DOC + Exercices] Mise en place d’un système d’authentification centralisée sur linux (Exemple sur CentOs)
+Le prix initial était : 25,350CFA.
+Le prix actuel est : 5,450CFA.
+L’authentification est le processus de confirmation d’une identité Il aide à validé l’identité de l’utilisateur ou du processus Il ajoute […]
+L’authentification est le processus de confirmation d’une identité
+Il aide à validé l’identité de l’utilisateur ou du processus
+Il ajoute une couche de protection au processus d’identification
+Il nécessite une information qu’un seul utilisateur ou un processus pourrait avoir
+Il existe 02 types d’authentification :
+(Le plus connu et le plus utilisé) : L’utilisateur utilise un moyen d’authentification différent pour chaque application et système
+: L’utilisateur utilise un moyen d’authentification unique pour toutes les applications et systèmes
+Lorsque les utilisateurs ont trop d’information d’authentification, ils leurs arrivent de les stocker de manière non sécurisée (Post-it, bloc note, etc)
+L’authentification unique permet de simplifiée le processus d’authentification
+Ils ont un seul identifiant pour gérer tous les accès
+Types d’authentifications centralisées abordées : Kerberos, Ldap, SSSD, OpenID, OAuth.
+Ce support inclus un cas pratique réel à répliquer directement en entreprise :
+La mise en place d’un serveur DNS avec Pihole
+La mise en place d’un SSO avec OpenLdap
+La mise en place d’un SSO pour les plateformes web tel que WordPress avec Keycloack
+La mise en place d’un SSO avec Kerberos
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “[DOC + Exercices] Mise en place d’un système d’authentification centralisée sur linux (Exemple sur CentOs)”
+pour publier un avis.
+[Livre] Recueil des politiques de sécurité

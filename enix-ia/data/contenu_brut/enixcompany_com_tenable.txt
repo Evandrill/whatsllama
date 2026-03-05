@@ -1,0 +1,32 @@
+Tenable : Leader en Gestion de l'Exposition
+Tenable, leader mondial en gestion de l’exposition et en cybersécurité, se consacre à l’isolement et à l’éradication des vulnérabilités qui compromettent la sécurité des organisations
+Tenable s’engage à aider les entreprises à poursuivre leurs ambitions sans craindre pour leur sécurité. Leur mission est de réduire les risques d’affaires en fermant les lacunes de sécurité prioritaires.
+La plateforme de gestion des expositions Tenable One offre une vue intégrée de la posture de sécurité d’une organisation, permettant d’identifier et de prioriser les vulnérabilités en fonction de leur impact potentiel sur l’entreprise.
+Considéré comme le meilleur outil de gestion des vulnérabilités, Nessus permet d'effectuer des scans approfondis et de fournir des rapports détaillés sur les vulnérabilités identifiées, facilitant ainsi leur remédiation.
+Cette solution assure une protection robuste pour les environnements cloud, en évaluant les configurations et en détectant les vulnérabilités potentielles avant qu’elles ne soient exploitées
+Permettant de gérer les risques liés aux identités, cette solution aide les organisations à identifier les vulnérabilités dans leurs systèmes d’authentification et à renforcer leur sécurité.
+Conçue spécifiquement pour protéger les systèmes opérationnels, cette solution offre une visibilité et un contrôle accrus sur les environnements industriels et critiques, garantissant la conformité et la sécurité des infrastructures essentielles.
+Tenable est reconnu pour sa capacité à offrir une gestion proactive des vulnérabilités, soutenue par des recherches approfondies et une intelligence des menaces. Leur approche intégrée permet aux équipes de sécurité et aux dirigeants d’entreprise de collaborer efficacement pour minimiser les risques.
+Gestion Proactive des Vulnérabilités
+Elle se positionne en tant que leader dans la gestion proactive des vulnérabilités, garantissant une sécurité continue et une réduction significative des risques.
+Grâce à une visibilité centralisée sur la surface d'attaque, les entreprises peuvent mieux comprendre leurs risques et agir rapidement pour les atténuer.
+Elle aide les entreprises à optimiser leurs opérations de sécurité, réduisant le temps consacré à l'investigation et à la réponse aux incidents.
+Leader sur le marché
+: Tenable est régulièrement reconnu par des organismes d'analyse de l'industrie, tels que Gartner et Forrester, pour sa position de leader dans la gestion des vulnérabilités.
+: Tenable est classé comme le numéro un dans le partage de marché de la gestion des vulnérabilités par IDC, soulignant son impact sur l'industrie.
+Approche de la Sécurité
+Gestion des Risques en Temps Réel
+: Tenable fournit des analyses en temps réel qui permettent aux entreprises de réagir rapidement aux nouvelles vulnérabilités.
+Analyse des Menaces Intelligentes
+: La plateforme utilise l'intelligence artificielle et l'apprentissage automatique pour améliorer continuellement ses capacités de détection et de réponse.
+Engagement en matière de Sécurité
+: Tenable adopte une approche collaborative et unifiée, où les employés, les clients et les partenaires travaillent ensemble pour atteindre des objectifs communs en matière de cybersécurité.
+: Tenable s'engage à améliorer la cybersécurité dans les communautés, en offrant des formations et des ressources aux entreprises et aux professionnels de la sécurité.
+: Tenable collabore avec divers partenaires technologiques pour offrir des intégrations transparentes avec d'autres solutions de sécurité et de gestion des risques.
+Support aux Fournisseurs de Services Gérés (MSP)
+: Tenable offre des solutions spécialement conçues pour les MSP, leur permettant de fournir des services de sécurité à leurs clients de manière efficace.
+: Une solution qui permet d'évaluer la posture de cybersécurité de l'organisation en fournissant des mesures quantifiables des progrès réalisés en matière de gestion des risques.
+: Une plateforme basée sur le cloud qui simplifie la gestion des vulnérabilités et permet une visibilité sur l’ensemble de l'environnement numérique.
+: Tenable sert un large éventail de clients, des petites entreprises aux grandes entreprises, y compris 65 % des entreprises du Fortune 500 et 50 % des Global 2000.
+: Avec des bureaux et des partenaires dans le monde entier, Tenable est bien positionné pour répondre aux besoins de sécurité de ses clients à l’échelle mondiale.
+Le partenariat entre ENIX SARL et Tenable marque un tournant dans notre capacité à offrir des solutions de cybersécurité de pointe à nos clients. Ensemble, nous nous engageons à renforcer la sécurité des organisations face aux menaces cybernétiques modernes.

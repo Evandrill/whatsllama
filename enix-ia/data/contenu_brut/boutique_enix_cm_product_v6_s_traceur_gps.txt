@@ -1,0 +1,50 @@
+V6-S – Traceur GPS
+V6-S – Caméra Double 4G pour Véhicules Commerciaux (Vue Avant & Intérieure)
+V6-S – Caméra Double 4G pour Véhicules Commerciaux (Vue Avant & Intérieure)
+est une caméra embarquée double 4G conçue pour les véhicules commerciaux, offrant un enregistrement simultané des vues avant (route) et intérieure (conducteur). Dotée de fonctionnalités avancées telles que la surveillance vidéo en direct, l’écoute vocale, la mise à jour OTA, l’interphone à distance, et bien plus, cette solution est idéale pour :
+Taxis et véhicules de transport partagé
+Transport scolaire et public
+Codage vidéo : H.264
+Codage image : JPEG, 720P
+Fréquence : 1-30 images par seconde (15 fps par défaut).
+Mémoire : 1 carte TF de
+Précision de localisation :
+Vidéo (jaune), GSM (bleu), GPS (rouge).
+: 110 mm × 70 mm × 28 mm, poids 210 g.
+: poids 51 g.
+V6-S-CN : 900/1800 MHz.
+V6-S-LA : 850/900/1800/1900 MHz.
+Vue route (ADAS) et vue conducteur (DMS).
+Systèmes de Surveillance Intelligente
+DMS (Driver Monitoring System)
+: Surveillance du conducteur avec alertes sonores pour éviter la fatigue ou l’inattention.
+ADAS (Advanced Driver Assistance System)
+: Prévention des collisions grâce à des alertes embarquées en cas de danger potentiel.
+Alertes de Collision et de Renversement
+Envoi d’une alerte en cas d’accident ou de retournement du véhicule.
+Relecture de Vidéos et Captures à Distance
+Accès aux vidéos sauvegardées dans la carte mémoire.
+Capture à distance des photos et des informations de localisation.
+Surveillance Vidéo en Temps Réel
+Suivi à distance du statut du véhicule à tout moment.
+Interphone et Écoute à Distance
+Fonction d’interphone pour communiquer directement avec le conducteur.
+Écoute en temps réel pour surveiller l’environnement sonore.
+convient aux secteurs suivants :
+Taxis et Transport partagé
+: Garantir la sécurité des passagers et conducteurs.
+: Améliorer la sécurité et optimiser les performances des conducteurs.
+: Fournir une surveillance accrue pour la sécurité des passagers.
+Pourquoi Opter pour la V6-S ?
+Prévention des accidents grâce à DMS et ADAS.
+Détection des comportements à risque.
+Surveillance en Temps Réel
+Contrôle à distance via plateformes Android/iOS/Web.
+Mémoire de grande capacité pour une rétention prolongée des données.
+Conception robuste et précise pour une performance stable dans divers environnements.
+Aucun, Installation à domicile, Installation sur site
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “V6-S – Traceur GPS”
+R31 – Traceur GPS
+V6 – Traceur GPS
+R11 – Traceur GPS

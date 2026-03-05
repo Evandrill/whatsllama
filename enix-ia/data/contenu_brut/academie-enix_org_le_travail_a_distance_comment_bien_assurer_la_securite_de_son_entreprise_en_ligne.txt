@@ -1,0 +1,11 @@
+Comment réduire les risques de cyber-attaques du travail à distance ? Voici quelques recommandations.
+Faire comprendre aux employés ces nouveaux risques. Leur expliquer l’importance d’utiliser des connexions sécurisées ou d’avoir une seule connexion fixe pour accéder aux données de l‘entreprise, etc…
+Faire des rappels de formation régulièrement. Chaque 3 ou 6 mois ou selon votre convenance. Afin que les employés restent à jour et alerte sur les questions de sécurité.
+Fournir, si possible des ordinateurs ou appareils dédiés aux employés spécialement pour le travail. Installer des pare-feu et logiciels sur l’appareil en question et maintenir la mise à jour.
+Contrôler les appareils que les employés peuvent ou ne peuvent pas utiliser pour le travail. Contrôler si un document devrait être téléchargé par l’employé ou seulement vu en ligne.
+Bloquer l’accès des appareils non autorisés ou utiliser des logiciels pour sécuriser la connexion des employés.
+Mettre en place des systèmes d’authentification à deux étapes afin de protéger les comptes employés contre les accès non autorisés.
+Avoir un VPN (Virtual Private Network) que les employés pourront utiliser pour se connecter et consulter les documents confidentiels.
+S’assurer que l’équipe informatique soit facilement joignable par les employés en cas de besoin.
+Cette liste n’est pas exhaustive et vous pouvez la modifier en y ajoutant plus de sécurité selon les besoins de votre entreprise ou en fonction du niveau d’accès des différents employés.
+pour publier un commentaire.

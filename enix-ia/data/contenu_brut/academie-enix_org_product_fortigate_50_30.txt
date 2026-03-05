@@ -1,0 +1,16 @@
+Les pare-feux d’entrée de gamme FortiGate sont disponibles dans un format compact et économique qui consolide des fonctionnalités réseau et de sécurité avancées contre les cyber-attaques. Ces pare-feux sont conçus autour de processeurs de sécurité SOC (system-on-a-chip) et proposent le meilleur en matière de VPN IPSec, de protection contre les menaces et de performances pour l’inspection des flux SSL.
+Nos fonctionnalités SD-WAN intégrées permettent aux entreprises d’interconnecter leurs multiples sites, pour encourager la transformation digitale et l’adoption du cloud même sur ces sites distants. Cette approche améliore la productivité et se veut une alternative moins onéreuse aux liens MPLS, en offrant un accès direct à Internet et aux applications SaaS.
+Pour une gestion plus simple, FortiCloud dote ces appliances d’un déploiement automatisé, d’une gestion à partir du cloud, de fonctions complètes de logs et de différentes options de configuration. L’interface de gestion unifiée prend en charge une ou plusieurs appliances de sécurité.
+Les appliances FortiGate série 50 – 30 offrent jusqu’à 5 Gbit/s de débit de pare-feu ainsi que plusieurs ports GE intégrés 1. Cette combinaison de performances, de densité de ports et de sécurité consolidée offre une plate-forme idéale pour les succursales.
+Fournit une intégration étroite du réseau à la nouvelle génération de sécurité.
+Identifie des milliers d’applications dans le trafic réseau pour une inspection approfondie et une application granulaire des stratégies
+Offre les meilleures performances de protection contre les menaces du secteur et une latence ultra-faible à l’aide d’un processeur de sécurité spécialement conçu
+Testé et validé de manière indépendante pour une efficacité et des performances de sécurité optimales
+Offre des fonctionnalités de mise en réseau avancées qui s’intègrent de manière transparente à la sécurité avancée de couche 7 et aux domaines virtuels (VDOM) pour offrir une flexibilité de déploiement étendue, une mutualisation et une utilisation efficace des ressources
+Inclut une console de gestion efficace, simple à utiliser et offrant une automatisation et une visibilité du réseau
+Permet aux produits Fortinet et des partenaires prêts pour fabric d’offrir une visibilité plus large, une détection intégrée de bout en bout, un partage de renseignements sur les menaces et une correction automatisée
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “FortiGate 50-30”
+pour publier un avis.
+Sophos XG 135 – Rev 3 – dispositif de sécurité – avec EnterpriseProtect Plus pendant 3 ans
+Sophos SG 310 – dispositif de sécurité

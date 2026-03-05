@@ -1,0 +1,52 @@
+V6 – Traceur GPS
+V6 – Caméra de Tableau de Bord 4G avec ADAS et Suivi GPS en Temps Réel
+V6 – Caméra de Tableau de Bord 4G avec ADAS et Suivi GPS en Temps Réel
+est une caméra de tableau de bord LTE conçue spécifiquement pour les véhicules commerciaux. Elle offre la possibilité d’enregistrer 4 canaux vidéo distincts simultanément et fournit des algorithmes avancés
+(Système d’Assistance au Conducteur) et
+(Système de Surveillance du Conducteur) pour améliorer la sécurité et la prise de conscience des conducteurs sur la route.
+Idéale pour les flottes de covoiturage, les systèmes télématiques d’assurance, les concessionnaires automobiles et plus encore, la
+combine haute définition, surveillance en temps réel et alertes intelligentes pour garantir une conduite plus sûre et plus efficace.
+Caméra principale (route) :
+Caméra du conducteur :
+Caméra intérieure dôme :
+Codage Vidéo et Images
+Image : JPEG, 1080P/720P
+1 à 30 images par seconde (25 fps par défaut).
+Supporte deux cartes mémoire
+TF de 128 Go
+Positionnement multi-base stations et satellites pour une localisation précise.
+ARM Cortex-A53, Quad Core
+1GB DDR4 + 8GB EMMC
+4G CAT 4 / 3G WCDMA
+CN-GSM : 900/1800 MHz
+EU-GSM : 900/1800 MHz
+Système de Surveillance du Conducteur (DMS)
+Utilise un algorithme d’intelligence artificielle pour détecter l’état du conducteur et émettre des alertes sonores si nécessaire.
+Système d’Assistance au Conducteur (ADAS)
+Avertissements intelligents pour prévenir les collisions potentielles et incidents critiques sur la route.
+En cas de collision ou de renversement, un signal d’alarme est envoyé pour alerter le gestionnaire de flotte.
+Surveillance Vidéo en Temps Réel
+Accès en temps réel à la vidéo depuis n’importe où via une application dédiée.
+Accès rapide et facile aux fichiers vidéo enregistrés sur la carte mémoire.
+Recherche Photo à Distance
+Capture à distance d’images et informations de localisation via un seul clic.
+Flottes de Covoiturage et Transport Partagé
+Améliore la sécurité des conducteurs et des passagers tout en optimisant la gestion des véhicules.
+Idéal pour les flottes d’assurances permettant de collecter des preuves d’incidents et de réduire les coûts d’assurance.
+Suivi et surveillance des véhicules d’essai et de démonstration.
+Flottes de Véhicules Commerciaux
+Outil indispensable pour le suivi et la sécurité des camions, des véhicules utilitaires et des transports en commun.
+Pourquoi Choisir la V6 ?
+Grâce à ses systèmes
+, la caméra V6 assure une conduite plus sûre, réduisant les risques d’accidents.
+La caméra enregistre en haute définition (1080p), garantissant une image claire et précise des événements.
+Suivi en Temps Réel
+La fonctionnalité de suivi en temps réel permet de suivre les véhicules de flotte et d’agir rapidement en cas de besoin.
+Accès Facile aux Données
+Les vidéos peuvent être consultées à distance via une application, facilitant la gestion des incidents et l’analyse des comportements de conduite.
+Aucun, Installation à domicile, Installation sur site
+Il n’y a pas encore d’avis.
+Soyez le premier à laisser votre avis sur “V6 – Traceur GPS”
+R11 – Traceur GPS
+V6-S – Traceur GPS
+R31 – Traceur GPS

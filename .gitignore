@@ -1,0 +1,75 @@
+# --- Nested git repos (vendored) ---
+**/.git/
+
+# --- Secrets / local env ---
+.env
+.env.*
+!.env.example
+!.env.template
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
+
+# --- Node.js ---
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.pnp.cjs
+.pnp.loader.mjs
+
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+
+# --- WhatsLLaMA runtime (WhatsApp session + local DB) ---
+**/.wwebjs_auth/
+**/.wwebjs_cache/
+whatsllama-server/db.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+
+venv/
+.venv/
+.python-version
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# --- Local vector DB / sqlite ---
+enix-ia/db/
+enix-ia/conversation_logs.jsonl
+*.sqlite
+*.sqlite3
+
+# --- Archives / packages ---
+*.zip
+*.vsix

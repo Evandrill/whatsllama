@@ -1,0 +1,6 @@
+De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l’éditeur.
+Non spécifié par l’éditeur
+Google Chrome versions antérieures à 94.0.4606.81
+Se référer au bulletin de sécurité de l’éditeur pour l’obtention des correctifs (cf. section Documentation).
+Bulletin de sécurité Google du 07 octobre 2021
+pour publier un commentaire.

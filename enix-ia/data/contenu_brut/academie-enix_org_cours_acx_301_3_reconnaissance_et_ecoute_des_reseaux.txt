@@ -1,0 +1,31 @@
+Bénéficiez de de 10% de réduction sur tous nos produits avec le code promo ACX-WELCOME
+ACX 301.3 – Reconnaissance et Ecoute des Réseaux
+ACX 301.3 – Reconnaissance et Ecoute des Réseaux
+La reconnaissance constitue la première phase critique de tout processus d’évaluation de sécurité. Elle se définit comme l’ensemble des techniques et méthodologies permettant de collecter des informations sur une cible (organisation, système ou réseau) afin d’en identifier les caractéristiques, les vulnérabilités potentielles et les vecteurs d’attaque possibles.
+Dans le contexte professionnel de la cybersécurité, la reconnaissance ne représente pas une simple collecte aléatoire d’informations, mais une démarche méthodique et structurée visant plusieurs objectifs précis :
+: Identifier les systèmes, services, applications et technologies déployés au sein de l’environnement cible.
+Déterminer la surface d’attaque
+: Évaluer l’ensemble des points d’entrée potentiels et des interfaces exposées qui pourraient être exploités.
+Identifier les vulnérabilités potentielles
+: Détecter les faiblesses techniques, organisationnelles ou humaines susceptibles d’être exploitées.
+Comprendre les mécanismes de défense
+: Analyser les mesures de sécurité en place (pare-feu, systèmes de détection d’intrusion, filtrage de contenu, etc.).
+Établir une base de connaissances
+: Constituer un référentiel d’informations qui servira de fondement aux phases ultérieures d’analyse et de test.
+Introduction à la Reconnaissance
+Fondamentaux et méthodologies de la reconnaissance en cybersécurité
+Introduction à la reconnaissance – Kung Fu
+Les outils essentiels pour la reconnaissance en cybersécurité
+Outils de reconnaissance – Kung Fu
+Méthodologies et outils de collecte d’informations en sources ouvertes
+OSINT – Kung Fu
+Scan et Énumération des Réseaux
+Méthodologies et outils pour la cartographie des infrastructures réseau
+Scans et énumération – Kung Fu
+Reconnaissance des Pare-feu, NDR, EDR
+Recon des parefeu, NDR et EDR – Kung FU
+Nmap scripting – Kung Fu
+Ecoute des Réseaux et Capture de Trafic
+Analyse du Trafic Réseau
+Analyse du Trafic Réseau – Kung Fu
+pour publier un commentaire.

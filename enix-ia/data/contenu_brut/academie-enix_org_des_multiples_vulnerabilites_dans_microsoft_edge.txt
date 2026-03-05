@@ -1,0 +1,9 @@
+De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité et une élévation de privilèges.
+Contournement de la politique de sécurité
+Microsoft Edge versions antérieures à 93.0.961.38
+Se référer aux bulletin de sécurité ci-dessous pour l’obtention des correctifs.
+Bulletin de sécurité Microsoft CVE-2021-36930 du 02 septembre 2021
+Bulletin de sécurité Microsoft CVE-2021-26436 du 02 septembre 2021
+Bulletin de sécurité Microsoft CVE-2021-38641 du 02 septembre 2021
+Bulletin de sécurité Microsoft CVE-2021-38642 du 02 septembre 2021
+pour publier un commentaire.

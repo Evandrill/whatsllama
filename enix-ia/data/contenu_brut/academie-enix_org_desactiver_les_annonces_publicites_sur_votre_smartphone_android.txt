@@ -1,0 +1,15 @@
+La méthode décrite ci-dessous fonctionne sur Android, à partir de la version 9.0, cependant, si votre appareil dispose d’une version Android inférieure à celle requise, vous pouvez également utiliser le bloqueur de publicités «
+» : c’est le meilleur moyen de se débarrasser des publicités intrusives et du suivi en ligne, et de protéger votre ordinateur des logiciels malveillants. Faites en sorte que votre navigation en ligne soit plus rapide, plus sûre et plus tranquille avec AdGuard
+Vous pouvez trouver la version de l’Android en allant dans les paramètres système en ouvrant l’élément “À propos de l’appareil” ou “À propos du téléphone”. Le champ Version Android indiquera la version actuellement installée.
+Passons maintenant directement à la désactivation des annonces. Notez que sur différents appareils, les noms des éléments peuvent différer:
+2. Nous voyons l’élément DNS privé. (Vous pouvez l’avoir dans un menu séparé “
+3. Dans le champ qui s’ouvre, entrez “
+Voilà, fermez les paramètres et profitez de l’absence d’annonces.
+Vous pouvez également désactiver la publicité via un routeur et par la suite tous les appareils du réseau fonctionneront sans publicité. Cette méthode fonctionne sur tous les appareils connectés au routeur, PC, ordinateur portable, téléphone, etc.
+Par ailleurs, nous pouvons aussi bloquer les publicités en utilisant
+1. Nous entrons dans les paramètres du routeur via le navigateur, conduisons dans la ligne 192.168.0.1, ou 192.168.1.1 le mot de passe et la connexion, si vous n’avez pas changé d’administrateur
+2. Nous trouvons les paramètres DNS, sur chaque routeur de différentes manières.
+3. Nous conduisons dans ces adresses:
+Ça y est, il n’y a plus de publicités; satisfait? N’hésitez pas à partager cet article
+Vous pouvez également le faire sur pc comme sur l’image ci-dessus
+pour publier un commentaire.

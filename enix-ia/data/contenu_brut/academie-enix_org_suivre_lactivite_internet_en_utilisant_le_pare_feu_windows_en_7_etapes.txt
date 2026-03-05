@@ -1,0 +1,18 @@
+Tout d’abord, ouvrez la recherche Windows 10 et tapez ‘Pare-feu’. Ouvrez l’
+option de pare-feu Windows Defender.
+Sur la page suivante, cliquez sur l’option
+Pare-feu Windows avec sécurité avancée sur l’ordinateur
+local ” placée dans le volet de gauche pour accéder aux paramètres du journal. Après cela, cliquez sur les propriétés à partir du volet de droite.
+Vous pouvez voir en haut l’option “
+” pour tous les onglets. Voici ce que représente chaque onglet.
+: C’est un profil auquel vous devez accéder si vous travaillez sur la connexion qui est le réseau Wifi où le nom de domaine est donné par le contrôleur de domaine. Vous n’aurez peut-être pas besoin d’accéder à ce profil, car il n’est généralement pas utilisé dans les réseaux domestiques.
+: Il s’agit du profil auquel vous devrez accéder si vous travaillez sur toute connexion réseau privée. Cela inclut également vos réseaux domestiques et personnels. C’est la sélection à laquelle vous êtes le plus susceptible d’accéder.
+: C’est le profil auquel vous devrez accéder si vous travaillez sur une connexion à un réseau public comme le WiFi public. Selon le type de connexion, vous venez de sélectionner l’option Log pour cet onglet uniquement.
+Le moment est venu de lancer le processus de journalisation. Pour ce faire, réglez les deux menus déroulants sur “
+“, puis quittez le panneau en cliquant sur le bouton
+Une fois l’étape ci-dessus terminée, l’ordinateur commencera à enregistrer toute l’activité du pare-feu. Pour consulter le journal, rendez-vous dans la fenêtre des paramètres avancés, cliquez sur l’option “
+” à gauche, puis sous les “
+cliquez sur le lien
+derrière le nom du fichier.
+Ce fichier est le fichier journal, et il s’ouvrira donc sur l’écran de l’appareil
+pour publier un commentaire.

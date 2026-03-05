@@ -1,0 +1,11 @@
+# Fichiers de configuration de l'éditeur
+.vscode/
+*.swp
+
+# Dépendances (si on en ajoute plus tard)
+node_modules/
+package-lock.json
+
+# Fichiers de build ou de packaging
+dist/
+*.zip

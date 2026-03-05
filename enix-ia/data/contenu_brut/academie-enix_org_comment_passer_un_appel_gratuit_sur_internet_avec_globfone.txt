@@ -1,0 +1,19 @@
+est une plateforme Web à la pointe de la technologie qui vous permet de passer des
+appels téléphoniques internationaux gratuits
+tout aussi gratuits à presque tous les téléphones mobiles ou fixes dans le monde. L’idée derrière Globfone est de fournir gratuitement des services de télécommunication tels que des SMS et des appels internationaux aux utilisateurs du monde entier. Il est possible avec Globfone de passer un appel quand bien même le destinataire n’est pas connecté à Internet. Et il ne faut pas forcément pas avoir un compte. Les étapes à suivre sont les suivantes :
+• Se rendre sur le site
+• S’assurer d’utiliser un navigateur Internet à jour. Globfone est multiplateforme et fonctionne dans tous les navigateurs compatibles Java, dans tous les navigateurs modernes ;
+• Si le bon plug-in ou la bonne technologie n’est pas entièrement pris en charge par votre navigateur, un message d’erreur s’affiche et une option vous permet d’accéder à son site Web officiel pour garantir une fonctionnalité complète. Si la technologie est bonne cliquez sur «
+• L’appel est lancé et il va apparaître une boîte de dialogue pour autoriser l’utilisation du micro et des haut-parleurs. Si vous ne voulez pas que cette boîte de dialogue s’affiche la prochaine fois que vous utilisez ce service,
+cochez la case en bas
+• Allumer le microphone et les haut-parleurs et s’assurer que tous les périphériques audio sont correctement connectés et fonctionnent
+• Il y’ a une liste de pays sur le côté droit de l’écran.
+vers lequel vous voulez émettre l’appel.
+Entrez le numéro de téléphone
+à l’aide de votre clavier en utilisant le format international en entrant la code du pays respectif suivi du numéro de téléphone vers lequel un appel sera passé.
+• Cliquez sur «
+Je ne suis pas un robot
+• A la fin de l’appel,
+cliquer sur le bouton rouge
+Il est important de savoir qu’au cours de l’appel, Globfone lance le processus de numérotation et un compteur apparaît sur l’écran pour indiquer la durée pendant laquelle vous pouvez rester sur cet appel. La durée des appels dépend de plusieurs facteurs comme par exemple la popularité de la destination.
+pour publier un commentaire.

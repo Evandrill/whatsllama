@@ -1,0 +1,24 @@
+Cybercriminalité et Santé Mentale au Cameroun
+Diagnostic, Prise en Charge et Résilience Collective pour les Victimes, les Auteurs et les Acteurs de la Lutte
+La montée fulgurante du cybercrime au Cameroun ne se limite pas aux pertes financières ou aux violations de données. Derrière ces actes numériques se cachent des impacts psychologiques profonds, souvent invisibles mais aux conséquences dramatiques.
+Dans ce rapport, ENIX SARL, entreprise camerounaise spécialisée en cybersécurité, met en lumière les dimensions psychiatriques, sociales et contextuelles du cybercrime. L'étude révèle comment le cybercrime agit comme un véritable agent pathogène psychique, capable d’induire des traumatismes comparables à ceux d’une agression physique ou d’un accident grave.
+Victimes, auteurs et professionnels : tous impactés
+La particularité de ce phénomène est sa capacité à affecter divers groupes :
+, qui souffrent souvent de troubles anxieux, de stress post-traumatique, d’isolement social et parfois même d’idéations suicidaires.
+, souvent des jeunes en situation précaire, dont les comportements antisociaux ou narcissiques sont exacerbés par un environnement socio-économique complexe.
+Les forces de sécurité et les travailleurs sociaux
+, soumis à une exposition prolongée au stress chronique et au traumatisme vicariant, confrontés quotidiennement à la souffrance des victimes.
+Les hôpitaux : acteurs essentiels, victimes ignorées
+Une dimension importante soulignée par ENIX SARL est le rôle crucial mais négligé des hôpitaux. Ces institutions sont à la fois des cibles privilégiées des cyberattaques, vulnérables en raison de la sensibilité des données qu'elles détiennent, et des acteurs clés dans la réponse thérapeutique.
+Le personnel soignant, lorsqu'une attaque survient, subit un stress aigu qui peut évoluer vers des troubles durables comme le burnout, l’anxiété chronique ou le stress post-traumatique. Le rapport préconise ainsi une approche intégrée pour renforcer la cybersécurité des établissements hospitaliers et soutenir psychologiquement leur personnel.
+Recommandations concrètes pour le Cameroun
+ENIX SARL ne se contente pas de dresser un constat alarmant. L’entreprise propose des solutions et recommandations concrètes :
+Développement de programmes de formation adaptés pour professionnels de santé, forces de sécurité et éducateurs.
+Création de cellules spécialisées de prise en charge psychologique post-cyberattaque.
+Mise en place d’un cadre juridique et institutionnel robuste pour faciliter la coopération entre acteurs institutionnels et civils.
+Promotion d’une culture de résilience numérique à travers des campagnes de sensibilisation publiques.
+ENIX SARL affirme son engagement pour une lutte plus humaine contre le cybercrime. À travers ses actions de sensibilisation, ses formations innovantes et ses solutions technologiques adaptées au contexte camerounais, l’entreprise contribue activement à la construction d’une stratégie nationale où cybersécurité, santé mentale et justice sociale s’interconnectent efficacement.
+Ce rapport, premier du genre au Cameroun, est un appel à prendre au sérieux les implications psychologiques du cybercrime, à mobiliser les ressources nécessaires, et à unir toutes les forces pour construire une résilience collective face à cette menace croissante.
+Téléchargez l’intégralité du rapport ici :
+ISO/IEC 27037 – Maîtriser les Preuves Numériques
+Identification, Collecte, Acquisition et Préservation : Lignes Directrices Essentielles

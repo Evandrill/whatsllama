@@ -1,0 +1,21 @@
+Titre : Catalogue Général des Produits et Services d'ENIX SARL
+
+## Résumé des Services Principaux
+
+ENIX SARL est une société experte en cybersécurité et services informatiques. Nos services incluent :
+- Services de Sécurité Managés (MSSP) pour une surveillance 24/7.
+- Tests d'Intrusion (Pentesting) pour identifier les vulnérabilités de vos systèmes.
+- Informatique Légale (Forensic) pour enquêter sur les incidents de sécurité.
+- Fourniture et gestion de certificats PKI.
+- Développement d'applications et de solutions web sur mesure.
+- Hébergement web et solutions PaaS auto-hébergées.
+- Intégration de l'ERP Odoo.
+- Formations et certifications en cybersécurité via notre académie.
+
+## Résumé des Catégories de Produits
+
+Notre boutique en ligne propose une gamme de produits technologiques de pointe, notamment :
+- Caméras de Surveillance Intelligentes : Pour l'intérieur et l'extérieur, avec des fonctionnalités avancées (marques comme Imou).
+- Traceurs GPS : Pour la géolocalisation et la protection de véhicules (voitures, camions, motos).
+- Maison Connectée : Incluant des ampoules intelligentes et des aspirateurs robots.
+- Ordinateurs spécialisés : Appareils robustes Mozak conçus pour les missions de cyberdéfense.

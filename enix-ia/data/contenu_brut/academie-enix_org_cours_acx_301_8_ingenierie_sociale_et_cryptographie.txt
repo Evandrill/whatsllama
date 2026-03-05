@@ -1,0 +1,30 @@
+Bénéficiez de de 10% de réduction sur tous nos produits avec le code promo ACX-WELCOME
+ACX 301.8 – Ingénierie Sociale et Cryptographie
+ACX 301.8 – Ingénierie Sociale et Cryptographie
+est destiné aux professionnels de la cybersécurité souhaitant approfondir leurs compétences en
+. Il couvre à la fois les aspects théoriques et pratiques, avec un focus sur les techniques d’exploitation avancées, la rétro-ingénierie et le développement d’exploits.
+Objectifs du module :
+Analyser les vulnérabilités des applications
+: Comprendre les failles courantes et leur exploitation.
+Maîtriser les outils de débogage
+: Utilisation avancée de
+: Apprendre à démonter et analyser des applications complexes.
+Recherche et développement d’exploits
+: Méthodologies pour rechercher et créer des exploits, y compris pour
+Exploitation pour les applications desktop
+: Analyser des cas spécifiques d’applications de bureau.
+Familiarité avec les systèmes d’exploitation
+Compréhension des concepts fondamentaux de la
+Structure du module :
+Introduction aux failles des applications.
+Outils de débogage :
+Recherche d’exploits : méthodologies et techniques.
+Recherche d’exploits pour applications desktop.
+Conseils pour réussir :
+Suivez les sections dans l’ordre, réalisez les exercices pratiques (
+) et prenez des notes détaillées. La pratique régulière est essentielle pour maîtriser ces compétences avancées.
+Cryptographie et Cracking des Authentifications
+Ingénierie Sociale et Manipulation
+Ingénierie Sociale et Manipulation
+Scénario de Hacking courant en Afrique
+pour publier un commentaire.

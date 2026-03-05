@@ -1,0 +1,42 @@
+Dans cet article, nous allons vous montrer quelques astuces qui vont vous aider à solutionner votre problème et démarrer votre ordinateur normalement.
+Il existe trois raisons principales pour ce problème: Une défaillance avec l’alimentation, Le matériel est défectueux, Les fichiers Windows sont abîmés.
+Suivez ces étapes pour régler ce problème et  démarrer de nouveau votre PC normalement :
+Il peut s’agir d’un
+Si votre PC ne démarre pas lorsque vous pressez le bouton allumer et vous n’entendez aucun bruit, alors le problème est lié à l’alimentation.
+Il revient à vous de débrancher votre ordinateur et connecter un autre appareil électrique (un ventilateur ou une radio) à la même prise électrique murale. Si l’appareil ne s’allume pas non plus, le problème vient de la prise électrique, pas de l’ordinateur.
+Ensuite, Vérifier que tous les câbles sont bien branchés et qu’aucun n’a de jeu. Un câble mal branché peut suffire à empêcher l’ordinateur de fonctionner
+2. Il peut s’agir d’un
+Cependant, si vous entendez le bruit des ventilateurs et des disques durs mais l’écran ne s’allume pas, alors ici on peut conclure que le problème vient du matériel et les causes des défaillances de ce dernier peuvent être nombreuses.
+Vérifier l’écran de votre ordinateur : Pour cela, la meilleure solution consiste à brancher votre écran sur un autre ordinateur ! Vérifiez aussi que le câble reliant l’écran à la tour est bien connecté.
+Écoutez la séquence de bips pour identifier l’origine de la panne : Lorsque votre ordinateur est mis sous-tension, le BIOS fait l’inventaire du matériel présent dans l’ordinateur et effectue un test afin de vérifier le bon fonctionnement du matériel (carte mémoire, clavier, disque dure…).
+: Si le BIOS détecte une erreur, il va arrêter le système et il commence à émettre un signal sonore, sous forme d’une séquence de bips permettant d’identifier l’origine de la panne.
+Le pc démarre normalement
+Réinitialiser le CMOS en élevant la pile du Bios et en la remettant ou déplaçant le cavalier JP4
+1 bip long/1 bip court
+Problème de carte-mère ou de mémoire vive
+Enficher correctement les modules de mémoire vive, tester sa RAM ou les charger
+1 bip long/2 bips courts
+Problème lié à la carte graphique
+Vérifier que la carte graphique est bien enfichée, éventuellement, tester avec une autre carte vidéo
+1 bip long/3 bips courts
+Problème lié au clavier
+Vérifier que le clavier est bien enfiché et qu’aucune touche n’est enfoncée. Eventuellement, tester avec un autre clavier.
+1 bip long/9 bips courts
+Le BIOS est invalide, flasher le BIOS avec une version plus récente
+Problème dans les 64 premiers ko de la RAM
+La mémoire vive contient des erreurs. Essayer de la réinsérer correctement ou en changer
+La mémoire vive n’est pas rafraichie correctement. Remettre des valeurs de rafraichissement correctes dans le bios ou faire un reset du bios
+Vérifier que le processeur est correctement branché, que son ventilateur fonctionne. Eventuellement en changer
+Problème lié au clavier
+Vérifier que le clavier est bien enfiché et qu’aucune touche n’est enfoncée. Eventuellement, tester avec un autre clavier
+Problème lié à la carte graphique
+Vérifier que la carte graphique est bien enfichée, éventuellement, tester avec une autre carte vidéo
+Problème de mémoire vive
+Enficher correctement les modules de mémoire vive, tester sa RAM ou les changer
+Vérifier que tous les câbles d’alimentation sont bien reliés à la carte mère, tester avec une autre alimentation ou bien en changer
+Tester la carte graphique
+Pensez à déplacer la carte graphique dans un autre ordinateur pour savoir si elle fonctionne bien. Si vous entendez le lecteur DVD tourner, certains périphériques USB s’allumer (capteur souris) alors la carte graphique est fonctionnelle.
+3. Il peut s’agir d’un
+Votre ordinateur s’allume, mais après l’affichage de logo Windows, il se bloque. Dans ce cas, le problème est lié à un nouvel équipement matériel ou un nouveau programme ou encore un fichier système endommagé. Pour résoudre ce problème, redémarrez votre pc  et appuyer sur
+, dans le menu Options avancées de Windows sélectionner “dernière configuration valide connue” et taper
+pour publier un commentaire.

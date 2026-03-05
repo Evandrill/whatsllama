@@ -1,0 +1,23 @@
+Bénéficiez de de 10% de réduction sur tous nos produits avec le code promo ACX-WELCOME
+ACX 301.0: Introduction à l’ECWH et au Hacking Éthique
+ACX 301.0: Introduction à l’ECWH et au Hacking Éthique
+Module 0 de la certification ECWH
+Bienvenue dans le module d’introduction de la certification ENIX Certified White Hat (ECWH), la formation de référence en hacking éthique conçue spécifiquement pour le contexte camerounais et africain. Ce module fondamental vous permettra de découvrir les bases du hacking éthique, de comprendre le paysage des cybermenaces en Afrique, et de vous préparer aux modules techniques qui suivront.
+À propos de la certification ECWH
+La certification ECWH (nom de code ACX301) est développée par ENIX SARL et dispensée par l’Académie ENIX, un centre de formation professionnel agréé par le MINFOP. Elle vise à devenir la certification de référence en matière de tests d’intrusion (pentest) en Afrique francophone, en combinant standards internationaux et adaptation aux réalités locales.
+Objectifs du Module 0
+Comprendre les fondements du hacking éthique et son importance dans le paysage de la cybersécurité
+Découvrir l’histoire du hacking et les grandes figures qui ont marqué ce domaine
+Explorer le paysage des cybermenaces spécifiques au Cameroun et à l’Afrique
+Se familiariser avec le cadre légal et réglementaire de la cybersécurité au Cameroun
+Appréhender les enjeux éthiques et professionnels du métier de hacker éthique
+Se préparer aux modules techniques de la certification ECWH
+Ce module est organisé en huit sections complémentaires, conçues pour vous offrir une introduction complète au domaine du hacking éthique
+Contenu théorique complet couvrant tous les aspects du hacking éthique dans le contexte camerounais et africain.
+Paysage de la Cybersécurité
+Arnaques Courantes au Cameroun
+Hacktivisme et Grandes Figures du Hacking
+Cyberattaques en Période Électorale
+Cadre Légal et Réglementaire
+4 exercices pratiques pour mettre en application les concepts théoriques et développer vos compétences.
+Fiches de Travaux Pratiques

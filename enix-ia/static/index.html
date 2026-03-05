@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Chloé - ENIX SARL</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="chat-container">
+        <div id="chat-header">
+            <h2>Chloé - Conseillère ENIX</h2>
+            <span>(Architecture v6.9 - Interface Finale)</span>
+        </div>
+        <div id="chat-messages">
+            <!-- La conversation commence vide -->
+        </div>
+        <!-- MODIFICATION : L'indicateur est maintenant ici, mais caché par défaut -->
+        <div id="typing-indicator" class="message ai hidden">Écrit...</div>
+        <form id="chat-form">
+            <input type="text" id="chat-input" placeholder="Posez votre question à Chloé..." autocomplete="off" autofocus>
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
