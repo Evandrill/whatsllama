@@ -1,0 +1,27 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Ce projet est le composant central du système WhatsLLaMA. C'est un serveur Node.js qui agit comme un **orchestrateur** entre WhatsApp et un service d'IA externe.",
+  "main": "index.js",
+  "scripts": {
+    "start:ai": "cd enix-ia && python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000",
+    "start:server": "cd whatsllama-server && node app.js",
+    "start": "concurrently \"npm run start:ai\" \"npm run start:server\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Evandrill/whatsllama.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Evandrill/whatsllama/issues"
+  },
+  "homepage": "https://github.com/Evandrill/whatsllama#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,8 +1,9 @@
 // whatsllama-server/src/ai_service.js
 import axios from 'axios';
 import { getHistory, addMessage } from '../db.js';
+import logger from './logger.js';
 
-const AI_API_URL = 'http://localhost:8000/query';
+const AI_API_URL = process.env.AI_API_URL || 'http://localhost:8000/query';
 
 export async function getExpertResponse(prompt, contactId, contactName, settings, isRelaunch = false) {
     // Si ce n'est pas une relance, on sauvegarde le message de l'utilisateur
@@ -25,7 +26,7 @@ export async function getExpertResponse(prompt, contactId, contactName, settings
     }
 
     try {
-        console.log(`[AI SERVICE] Envoi de la requête à l'API Python pour ${contactName}...`);
+        logger.info(`Envoi de la requête à l'API Python pour ${contactName}`);
         const response = await axios.post(AI_API_URL, payload);
         const replyText = response.data.answer;
         
@@ -38,7 +39,10 @@ export async function getExpertResponse(prompt, contactId, contactName, settings
         
         return replyText;
     } catch (error) {
-        console.error("[AI SERVICE] Erreur de communication avec l'API Python:", error.response?.data || error.message);
+        logger.error("Erreur de communication avec l'API Python", {
+            error: error.response?.data || error.message,
+            contactName
+        });
         throw new Error("L'appel à l'IA experte a échoué.");
     }
 }
